@@ -1,0 +1,28 @@
+I know javascript basics ,to make it better i have started this .
+
+
+
+JavaScript is a programming language used to create dynamic content for websites. 
+It is a lightweight, cross-platform, and single-threaded programming language.
+It's an interpreted language that executes code line by line, providing more flexibility.
+Supports powerful frameworks and libraries like React, Angular, Vue.js, Node.js, and Express.js, widely used in modern web applications.
+Object-oriented and event-driven language, ideal for building scalable and responsive applications.
+Cross-platform and runs directly in all modern web browsers without the need for installation.
+Major companies like Google, Facebook, and Amazon use JavaScript in their tech stacks.
+
+
+
+
+
+JavaScript Variables:
+
+Variables in JavaScript are used to store data values. They can be declared in different ways depending on how the value should behave.
+
+Variables can be declared using var, let, or const.
+JavaScript is dynamically typed, so types are decided at runtime.
+You don’t need to specify a data type when creating a variable
+
+Declaring Variables in JavaScript:
+Before ES6 (2015): Variables were declared only with var, which is function-scoped and global-scoped, causing issues like hoisting and global pollution.
+ES6 Introduction:let and const were introduced to provide safer alternatives for declaring variables.
+Scope: let and const are block-scoped (limited to { } block) or global-scoped, reducing errors compared to var.
