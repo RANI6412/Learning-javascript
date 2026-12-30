@@ -1,0 +1,25 @@
+{
+    let a = 10;
+    const b = 20;
+
+    console.log(a); // 10
+    console.log(b); // 20
+}
+
+console.log(a); // Error
+console.log(b); // Error
+How does it work?
+1. { } creates a block.
+2. a and b are declared inside that block.
+3. We can access them inside the block.
+4. Once we come outside the block, we cannot access them.
+  let
+- We can declare a variable using let.
+- We can change its value.
+- We can reassign it.
+- We cannot declare the same variable again in the same scope.
+  . const
+- We can declare a variable using const.
+- We cannot reassign its value.
+- We must initialize it during declaration.
+- We cannot declare the same variable again in the same scope.
