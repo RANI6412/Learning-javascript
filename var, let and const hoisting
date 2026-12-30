@@ -1,0 +1,46 @@
+1. var
+
+Function-scoped (or globally scoped when declared outside a function).
+
+Can be reassigned and redeclared.
+
+Hoisted and initialized with undefined.
+
+Can be accessed before declaration without a ReferenceError (returns undefined).
+
+console.log(a); // undefined
+var a = 10;
+a = 20; // Allowed
+var a = 30; // Allowed
+
+2. let
+
+Block-scoped.
+
+Can be reassigned but cannot be redeclared in the same scope.
+
+Hoisted but not initialized.
+
+Remains in the Temporal Dead Zone (TDZ) until initialization.
+
+Accessing it before initialization causes a ReferenceError.
+
+let a = 10;
+a = 20; // Allowed
+// let a = 30; // Error
+
+3. const
+
+Block-scoped.
+
+Cannot be reassigned or redeclared in the same scope.
+
+Must be initialized during declaration.
+
+Hoisted but not initialized.
+
+Remains in the TDZ until initialization.
+
+const a = 10;
+// a = 20; // Error
+// const a = 30; // Error
